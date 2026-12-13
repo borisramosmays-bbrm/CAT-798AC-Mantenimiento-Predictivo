@@ -1,0 +1,11 @@
+control,resultado
+Cantidad de registros,APROBADO
+Cantidad de columnas,APROBADO
+Valores nulos,APROBADO
+Registros duplicados,APROBADO
+Fechas validas,APROBADO
+Continuidad temporal,APROBADO
+Valores numericos validos,APROBADO
+Sin valores negativos,APROBADO
+Etiquetas validas,APROBADO
+Secuencia de horas,APROBADO
