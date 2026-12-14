@@ -1,0 +1,11 @@
+Indicador,Valor
+Accuracy,0.985
+Precision,0.8
+Recall,0.6666666666666666
+F1-Score,0.7272727272727273
+Verdaderos negativos,193.0
+Falsos positivos,1.0
+Falsos negativos,2.0
+Verdaderos positivos,4.0
+Registros entrenamiento,800.0
+Registros evaluacion,200.0
