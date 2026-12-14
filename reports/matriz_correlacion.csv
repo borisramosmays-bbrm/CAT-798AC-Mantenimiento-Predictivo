@@ -1,0 +1,4 @@
+,presion_hidraulica_bar,temperatura_hidraulica_c,vibracion_rms_mm_s
+presion_hidraulica_bar,1.0,0.01092485280176828,-0.015894223059815245
+temperatura_hidraulica_c,0.01092485280176828,1.0,0.5431118202382959
+vibracion_rms_mm_s,-0.015894223059815245,0.5431118202382959,1.0
