@@ -7,6 +7,15 @@
 ![Status](https://img.shields.io/badge/Status-Functional%20Prototype-brightgreen)
 ![License](https://img.shields.io/badge/License-MIT-blue)
 
+## Accesos directos al proyecto
+
+[![Streamlit](https://img.shields.io/badge/Streamlit-Abrir_Dashboard-red?style=for-the-badge)](https://cat-798ac-mantenimiento-predictivo.streamlit.app/)
+
+[![GitDiagram](https://img.shields.io/badge/GitDiagram-Ver_Arquitectura-purple?style=for-the-badge)](https://gitdiagram.com/borisramosmays-bbrm/CAT-798AC-Mantenimiento-Predictivo)
+
+[![Gitingest](https://img.shields.io/badge/Gitingest-Analizar_Codigo-orange?style=for-the-badge)](https://gitingest.com/borisramosmays-bbrm/CAT-798AC-Mantenimiento-Predictivo)
+
+
 ## 1. Descripción del proyecto
 
 Proyecto de ingeniería aplicado al mantenimiento predictivo,
